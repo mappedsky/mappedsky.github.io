@@ -1,4 +1,7 @@
 User-agent: *
 Allow: /
 
+# Crawlers read robots.txt only at the root of a host, so the sitemaps of the
+# project docs served under this domain are listed here too.
 Sitemap: https://mappedsky.com/sitemap.xml
+Sitemap: https://mappedsky.com/seizu/sitemap.xml

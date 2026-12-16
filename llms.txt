@@ -1,0 +1,14 @@
+# MappedSky
+
+> MappedSky builds open-source infrastructure for security teams: Seizu, a reporting platform for Neo4j security graphs, and Confidant, a secret management service.
+
+## Projects
+
+- [Seizu](https://mappedsky.com/seizu/llms.txt): llms.txt for Seizu's documentation. Seizu is a configuration-driven reporting platform for Neo4j graph data, built for Cartography and security observability, with dashboards, a Cypher console, Temporal workflows, a built-in chat agent and an MCP server.
+- [Confidant](https://mappedsky.com/confidant/): a secret management service with KMS-backed envelope encryption, IAM-based auth and a versioned audit history; client libraries for Python, Go and Node.
+- [neo4j-read-only-plugin](https://github.com/mappedsky/neo4j-read-only-plugin): a Neo4j Community Edition plugin that makes the database read-only for everyone but an allow-list of users.
+
+## Optional
+
+- [Cartography](https://cartography-cncf.github.io/cartography/): the CNCF project that loads infrastructure assets and relationships into Neo4j, and the source of Seizu's graphs. MappedSky contributes to it.
+- [GitHub organization](https://github.com/mappedsky)

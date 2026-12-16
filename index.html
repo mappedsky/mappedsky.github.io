@@ -19,6 +19,20 @@
 </head>
 <body>
 <div id="root"></div>
+<!-- The page is drawn by React. Crawlers that don't run JavaScript (most LLM
+     crawlers among them) read this instead; keep it in step with repos.jsx. -->
+<noscript>
+  <main>
+    <h1>MappedSky · Open Source</h1>
+    <p>MappedSky builds open-source infrastructure for security teams who'd rather read source than read brochures.</p>
+    <ul>
+      <li><a href="https://mappedsky.com/seizu/">Seizu</a>: a Neo4j dashboard and reporting tool. A React + Python frontend for Neo4j graph databases, with dashboards, an interactive Cypher console, scheduled reports, and an MCP endpoint your agents can query. Built for Cartography graphs and security observability.</li>
+      <li><a href="https://mappedsky.com/confidant/">Confidant</a>: a secret management service with KMS-backed envelope encryption, IAM-based auth, and a versioned audit history.</li>
+      <li><a href="https://github.com/mappedsky/neo4j-read-only-plugin">neo4j-read-only-plugin</a>: read-only mode for Neo4j Community Edition, for everyone but an allow-list of users.</li>
+      <li><a href="https://cartography-cncf.github.io/cartography/">Cartography</a>: a CNCF project that pulls infrastructure assets and their relationships into a Neo4j graph. MappedSky is a contributor; Cartography feeds Seizu.</li>
+    </ul>
+  </main>
+</noscript>
 
 <!-- Compiled from the .jsx sources by `npm run build` (esbuild); the deploy
      workflow runs it before publishing. Load order matters: repos -> sky ->
