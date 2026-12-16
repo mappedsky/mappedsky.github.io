@@ -22,7 +22,7 @@ const REPOS = [
     updated: 'today',
     flagship: true,
     logoSvg: 'assets/seizu-logo-mark.svg',
-    url: 'https://mappedsky.github.io/seizu/',
+    url: 'https://mappedsky.com/seizu/',
     gh: 'mappedsky/seizu',
     // Asterism from the seizu logo-mark, projected into the 100×60 box
     stars3d: [
@@ -43,7 +43,7 @@ const REPOS = [
     license: 'Apache-2.0',
     updated: '~4 weeks ago',
     logoSvg: 'assets/confidant-logo.svg',
-    url: 'https://mappedsky.github.io/confidant/',
+    url: 'https://mappedsky.com/confidant/',
     gh: 'mappedsky/confidant',
     // Birds-in-flight chevron — the carrier pigeon in motion
     stars3d: [
